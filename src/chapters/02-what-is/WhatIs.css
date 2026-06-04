@@ -1,0 +1,111 @@
+.wi-stage {
+  justify-content: center;
+  align-items: center;
+}
+
+/* Step 0 */
+.wi-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.wi-product-name {
+  font-family: var(--font-display-en);
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(100px, 13vw, 180px);
+  color: var(--text);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.wi-product-sub {
+  font-family: var(--font-mono);
+  font-size: clamp(14px, 1.5vw, 20px);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+
+/* Step 1 */
+.wi-tech {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+}
+.wi-tech-label {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+}
+.wi-tech-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.wi-tech-card {
+  width: 200px;
+  padding: 28px 24px;
+  background: var(--surface-2);
+  border: var(--bw-1) solid var(--rule);
+  border-radius: var(--r-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--card-shadow, none);
+}
+.wi-tech-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-bottom: 4px;
+}
+.wi-tech-name {
+  font-family: var(--font-display-en);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--text);
+  text-align: center;
+}
+.wi-tech-sub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-mute);
+  letter-spacing: 0.06em;
+}
+
+/* Step 2 */
+.wi-tagline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.wi-tagline-text {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: clamp(40px, 5vw, 72px);
+  text-align: center;
+  line-height: 1.3;
+  color: var(--text-2);
+  margin: 0;
+}
+.wi-tagline-accent {
+  color: var(--accent);
+}
+
+.wi-screenshot {
+  width: min(640px, 88vw);
+  border-radius: var(--r-panel);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.16);
+  border: var(--bw-1) solid var(--rule);
+}
+.wi-img-wrap {
+  display: flex;
+  justify-content: center;
+}

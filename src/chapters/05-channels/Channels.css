@@ -1,0 +1,48 @@
+.ca-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  height: 100%;
+}
+
+.ca-headline {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 48px);
+  text-align: center;
+}
+
+.ca-accent { color: var(--accent); }
+.ca-subtitle { color: var(--text-2); }
+
+.ca-img-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.ca-screenshot {
+  width: min(680px, 90vw);
+  border-radius: var(--r-panel);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.16);
+  border: var(--bw-1) solid var(--rule);
+}
+
+.ca-img-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ca-img-row .ca-screenshot {
+  width: min(360px, 45vw);
+}
+
+.ca-agents {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}

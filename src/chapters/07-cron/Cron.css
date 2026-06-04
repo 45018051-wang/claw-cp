@@ -1,0 +1,30 @@
+.cr-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  height: 100%;
+}
+
+.cr-headline {
+  font-family: var(--font-display-cn);
+  font-weight: 700;
+  font-size: clamp(28px, 4vw, 48px);
+  text-align: center;
+}
+
+.cr-accent { color: var(--accent); }
+.cr-sub { color: var(--text-2); }
+
+.cr-img-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.cr-screenshot {
+  width: min(640px, 88vw);
+  border-radius: var(--r-panel);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.16);
+  border: var(--bw-1) solid var(--rule);
+}
