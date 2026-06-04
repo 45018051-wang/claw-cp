@@ -18,7 +18,7 @@ export default function Coldopen({ step }: Props) {
             transition={{ duration: 0.6 }}
           >
             <img
-              src="/screenshots/欢迎页界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/欢迎页界面.png`}
               alt="欢迎页"
               className="co-screenshot co-screenshot-main"
             />
@@ -111,7 +111,7 @@ export default function Coldopen({ step }: Props) {
               transition={{ delay: 0.3, duration: 0.5 }}
             >
               <img
-                src="/screenshots/启动界面.png"
+                src={`${import.meta.env.BASE_URL}screenshots/启动界面.png`}
                 alt="启动引导"
                 className="co-screenshot"
               />

@@ -31,7 +31,7 @@ export default function Skills({ step }: Props) {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/screenshots/技能SKILL界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/技能SKILL界面.png`}
               alt="技能市场"
               className="sk-screenshot"
             />

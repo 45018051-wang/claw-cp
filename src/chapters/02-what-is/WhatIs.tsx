@@ -18,7 +18,7 @@ export default function WhatIs({ step }: Props) {
             transition={{ duration: 0.6 }}
           >
             <img
-              src="/screenshots/欢迎页界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/欢迎页界面.png`}
               alt="wxl_claw 欢迎页"
               className="wi-screenshot"
             />
@@ -52,7 +52,7 @@ export default function WhatIs({ step }: Props) {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/screenshots/启动界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/启动界面.png`}
               alt="启动界面"
               className="wi-screenshot"
             />

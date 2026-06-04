@@ -25,7 +25,7 @@ export default function Chat({ step }: Props) {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/screenshots/聊天界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/聊天界面.png`}
               alt="聊天界面"
               className="ch-screenshot"
             />

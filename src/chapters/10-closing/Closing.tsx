@@ -17,7 +17,7 @@ export default function Closing({ step }: Props) {
             transition={{ duration: 0.6, ease: [0.19, 1, 0.22, 1] }}
           >
             <img
-              src="/screenshots/欢迎页界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/欢迎页界面.png`}
               alt="欢迎页"
               className="cl-screenshot"
             />

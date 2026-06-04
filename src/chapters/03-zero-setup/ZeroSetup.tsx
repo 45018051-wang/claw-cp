@@ -67,7 +67,7 @@ export default function ZeroSetup({ step }: Props) {
           transition={{ duration: 0.5 }}
         >
           <img
-            src="/screenshots/系统设置界面.png"
+            src={`${import.meta.env.BASE_URL}screenshots/系统设置界面.png`}
             alt="系统设置"
             className="zs-screenshot"
           />

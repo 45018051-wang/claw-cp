@@ -31,7 +31,7 @@ export default function Cron({ step }: Props) {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/screenshots/创建定时任务界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/创建定时任务界面.png`}
               alt="创建定时任务"
               className="cr-screenshot"
             />

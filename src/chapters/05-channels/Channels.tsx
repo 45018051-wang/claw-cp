@@ -30,7 +30,7 @@ export default function Channels({ step }: Props) {
             transition={{ delay: 0.3, duration: 0.5 }}
           >
             <img
-              src="/screenshots/频道管理-微信，qq频道.png"
+              src={`${import.meta.env.BASE_URL}screenshots/频道管理-微信，qq频道.png`}
               alt="频道管理"
               className="ca-screenshot"
             />
@@ -49,7 +49,7 @@ export default function Channels({ step }: Props) {
           >
             <div className="ca-img-row">
               <motion.img
-                src="/screenshots/智能体管理界面.png"
+                src={`${import.meta.env.BASE_URL}screenshots/智能体管理界面.png`}
                 alt="智能体管理"
                 className="ca-screenshot"
                 initial={{ opacity: 0, x: -20 }}
@@ -57,7 +57,7 @@ export default function Channels({ step }: Props) {
                 transition={{ duration: 0.4 }}
               />
               <motion.img
-                src="/screenshots/智能体管理界面2.png"
+                src={`${import.meta.env.BASE_URL}screenshots/智能体管理界面2.png`}
                 alt="智能体管理2"
                 className="ca-screenshot"
                 initial={{ opacity: 0, x: 20 }}

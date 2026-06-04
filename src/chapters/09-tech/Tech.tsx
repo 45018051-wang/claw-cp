@@ -75,7 +75,7 @@ export default function Tech({ step }: Props) {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/screenshots/模型列表界面.png"
+              src={`${import.meta.env.BASE_URL}screenshots/模型列表界面.png`}
               alt="模型列表"
               className="te-screenshot"
             />
