@@ -7,5 +7,5 @@ export default defineConfig({
     port: 5174,
     open: false,
   },
-  base: './',
+  base: '/claw-cp/',
 })

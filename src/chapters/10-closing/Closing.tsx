@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import "./Closing.css";
 
 interface Props {
@@ -9,16 +9,30 @@ export default function Closing({ step }: Props) {
   return (
     <div className="scene-pad cl-stage">
       {step === 0 && (
-        <motion.div
-          className="cl-message"
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, ease: [0.19, 1, 0.22, 1] }}
-        >
-          <div className="cl-line">让更多人用得上 AI 代理</div>
-          <div className="cl-line cl-line-sub">不用学命令行</div>
-          <div className="cl-line cl-line-sub">不用折腾配置文件</div>
-        </motion.div>
+        <>
+          <motion.div
+            className="cl-img-wrap"
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: [0.19, 1, 0.22, 1] }}
+          >
+            <img
+              src="/screenshots/欢迎页界面.png"
+              alt="欢迎页"
+              className="cl-screenshot"
+            />
+          </motion.div>
+          <motion.div
+            className="cl-message"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+          >
+            <div className="cl-line">让更多人用得上 AI 代理</div>
+            <div className="cl-line cl-line-sub">不用学命令行</div>
+            <div className="cl-line cl-line-sub">不用折腾配置文件</div>
+          </motion.div>
+        </>
       )}
 
       {step === 1 && (
